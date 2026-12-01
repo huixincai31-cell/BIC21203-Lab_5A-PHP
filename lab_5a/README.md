@@ -6,13 +6,31 @@ This repository contains the exercises for Lab 5A of BIC21203 Web Development. T
 ## Lab Exercises
 
 ### Question 1: Personal Details
-Display personal information using an HTML table with PHP.
+This exercise uses PHP to display personal details in an HTML table.
+
+**Output:**
+
+![Question 1 Output](screenshots/q1_output.png)
+
+---
 
 ### Question 2: Associative Array
-Create an associative array and display its contents using a foreach loop.
+This exercise demonstrates the use of an associative array and a `foreach` loop to display array contents.
+
+**Output:**
+
+![Question 2 Output](screenshots/q2_output.png)
+
+---
 
 ### Question 3: Calculate Area
-Create a PHP function named `calculateArea` to calculate the area of a given shape.
+This exercise demonstrates the use of a PHP function named `calculateArea` to calculate the area of a given shape.
+
+**Output:**
+
+![Question 3 Output](screenshots/q3_output.png)
+
+---
 
 ## Technologies Used
 - PHP
